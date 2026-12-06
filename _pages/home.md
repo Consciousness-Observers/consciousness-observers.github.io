@@ -57,6 +57,12 @@ permalink: /
     also present their own work across disciplines, and what is worth keeping is written up in
     public.
   </p>
+
+  <p>
+    CO-LAB was formally established on 7 December 2026 at its
+    <a href="/seminars/">inaugural forum</a>, with Professor Georg Northoff speaking on
+    consciousness as an interdisciplinary puzzle.
+  </p>
 </div>
 
 <div class="home-contact">
