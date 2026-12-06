@@ -38,6 +38,16 @@ One concept in three to five papers:
 
 Each paper goes to two or three people, who read it together and bring their own questions to the session.
 
+## How a session runs
+
+Before each session the papers are handed out; everyone reads and sends in the questions the reading left them with. The organiser collects those questions and circulates them the day before — to the room, and to the PhD students who recommended the papers — so the discussion starts from the same problems.
+
+On the evening itself we take the papers in order: whoever read a paper presents it, and the floor works through the question list. Afterwards each reader writes up the paper, and the write-ups are merged into one article that the group publishes together. Five sessions a term, evenings, over tea.
+
+## Session records
+
+Every session leaves a record — the concept, the papers, and what the argument actually turned on. They are kept in an open book, readable by the next session and by anyone following the same papers.
+
 <p style="margin: 1.4rem 0 0;">
   <a href="https://consciousness-observers.github.io/concepts-and-approaches/" style="display: inline-block; padding: 0.65rem 1.8rem; font-size: 0.9375rem; font-weight: 600; background: var(--global-theme-color); color: #fff; border-radius: 7px; text-decoration: none;">Read the book →</a>
 </p>

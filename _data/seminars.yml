@@ -1,10 +1,17 @@
-# CO-LAB Seminar Reports
-# Seminars will be added as they occur.
-# Fields: date, title, speaker, description, transcript_url (optional)
+# CO-LAB Seminars & Events
+# Entries appear newest first; the page groups them by year.
+# Fields: date, title, speaker, venue, kind, description, transcript_url, recording_url
 #
-# Example:
-# - date: 2026-07-01
-#   title: "First CO-LAB Seminar"
-#   speaker: "Speaker Name"
-#   description: "Brief description of the discussion."
-#   transcript_url: /assets/transcripts/2026-07-01.pdf
+# kind is free text and is shown as a small label (forum, lecture, seminar …).
+
+- date: 2026-12-07
+  kind: forum
+  title: "首届浙江大学意识科学学生论坛暨 CO-LAB 成立仪式"
+  title_en: "Inaugural Forum of CO-LAB"
+  speaker: "Georg Northoff — Fellow of the Royal Society of Canada; core professor, Institute of Mental Health Research, University of Ottawa"
+  venue: "Lecture Hall 201, Hainayuan Building 4 (Faculty of Science), Zhejiang University"
+  description: >
+    The forum marked CO-LAB's formal establishment and opened with Professor Northoff's lecture
+    Consciousness—An Interdisciplinary Puzzle. Hosted by the Future Learning Center and CO-LAB,
+    co-organized by the Office of Scientific Research, and part of Zhejiang University's 130th
+    Anniversary Series, Science and Humanities Lecture Series.

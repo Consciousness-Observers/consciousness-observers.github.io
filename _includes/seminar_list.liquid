@@ -7,14 +7,24 @@
 {% for seminar in sorted_seminars %}
 <div class="seminar-entry" style="margin-bottom: 1.25rem; padding: 1rem 1.25rem; border-left: 3px solid var(--global-divider-color);">
 <p style="font-size: 0.9rem; color: var(--global-text-color-light); margin-bottom: 0.2rem;">
-{{ seminar.date | date: "%B %d, %Y" }}
+{{ seminar.date | date: "%B %d, %Y" }}{% if seminar.kind %} · {{ seminar.kind }}{% endif %}
 </p>
 <p style="font-size: 1.05rem; font-weight: 600; margin-bottom: 0.2rem;">
 {{ seminar.title }}
 </p>
+{% if seminar.title_en %}
+<p style="font-size: 0.95rem; color: var(--global-text-color); margin-bottom: 0.3rem;">
+{{ seminar.title_en }}
+</p>
+{% endif %}
 {% if seminar.speaker %}
 <p style="font-size: 0.9rem; color: var(--global-text-color); margin-bottom: 0.3rem;">
 {{ seminar.speaker }}
+</p>
+{% endif %}
+{% if seminar.venue %}
+<p style="font-size: 0.9rem; color: var(--global-text-color-light); margin-bottom: 0.3rem;">
+{{ seminar.venue }}
 </p>
 {% endif %}
 {% if seminar.description %}
@@ -23,7 +33,10 @@
 </p>
 {% endif %}
 {% if seminar.transcript_url %}
-<a href="{{ seminar.transcript_url | relative_url }}" style="font-size: 0.85rem;">📄 Read transcript</a>
+<a href="{{ seminar.transcript_url | relative_url }}" style="font-size: 0.85rem;">Read transcript</a>
+{% endif %}
+{% if seminar.recording_url %}
+<a href="{{ seminar.recording_url | relative_url }}" style="font-size: 0.85rem; margin-left: 0.75rem;">Watch recording</a>
 {% endif %}
 </div>
 {% endfor %}
