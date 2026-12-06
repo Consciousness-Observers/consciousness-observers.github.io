@@ -9,13 +9,13 @@ nav_order: 6
 
 ### Who We're Looking For
 
-Students, postdocs, research assistants, independent scholars: anyone at a university or research institute who cares about consciousness.
+Students, postdocs, research assistants, independent scholars — anyone at a university or research institute who cares about consciousness.
 
 ### How It Works
 
 1. **Apply** — fill out the form
 2. **Observe** — attend one session as an observer
-3. **Present** — introduce your work at a second session. No formal talk needed.
+3. **Present** — introduce your work at a second session.
 4. **Vote** — members vote after the second session; a majority invites you in.
 
 ---

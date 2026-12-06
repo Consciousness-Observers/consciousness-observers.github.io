@@ -6,9 +6,7 @@ nav: true
 nav_order: 2
 ---
 
-Everyone here participates as an equal. A few volunteers handle logistics and website maintenance, but there are no roles, no ranks, and no hierarchy.
-
-Because we are a decentralised group, the order of members below is **shuffled on every page load** — nobody is listed first, and position carries no meaning.
+Everyone here participates as an equal and the order of members below is **shuffled on every page load**.
 
 {% include member_card.liquid %}
 

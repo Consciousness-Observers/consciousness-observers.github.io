@@ -24,15 +24,12 @@
   background: Psychology
   institution: Department of Psychology and Behavioral Sciences, Zhejiang University
   image: prof_pic.jpg
-  research_focus: "Imaging & Imagery — imagination and brain-state measurement, towards the brain’s construction of “Reality”"
+  research_focus: "Imaging & Imagery and the brain's construction of “Reality”"
   statement: >-
     At Zhejiang University I lead Imaging & Imagery, a research programme on how
-    imagination and perception together build the world we call “Reality”. In the first of
-    its two strands I study the cognitive neuroscience of imagination using behavioural
-    experiments, high-field task fMRI and EEG/ERP. In the
-    second I build the instruments: a computational toolkit over resting-state fMRI that
-    combines brain entropy, functional connectivity and EEG, to describe the dynamics of
-    brain states and how they differ between healthy people and patients.
+    imagination and perception together build the world we call “Reality”. I study the
+    cognitive neuroscience of imagination using behavioural experiments and high-field
+    task fMRI.
   personal_page: https://psychwangzihao.github.io
 
 - name: Yueyang Lu

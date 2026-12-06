@@ -28,31 +28,15 @@ For each concept we trace the same chain:
 - how the experiments were designed, and what alternatives were ruled out;
 - how the results were read — and how the field argued back.
 
-## What we read
+## Contents
 
-One concept per session, in three to five papers:
+One concept in three to five papers:
 
 - **Where it was proposed** — one paper.
 - **How it developed** — one or two.
 - **Where it was put to use** — one or two.
 
 Each paper goes to two or three people, who read it together and bring their own questions to the session.
-
-## How a session runs
-
-**Before.** Sign up; the organiser assigns you a paper. Read it, and send in what it left you wondering about. The day before, those questions are collected, ordered and sent to everyone — including the PhD students of the lab that recommended the paper — so the room arrives with the same questions.
-
-**During.** We take the papers in order. Whoever read a paper presents it; then the floor opens, working through the question list and whatever the PhD students bring back to it.
-
-**After.** Everyone writes up the paper they read. The organiser and the PhD student put those write-ups together into one article, on which they are corresponding authors and everyone else a co-first author.
-
-Five sessions a term, evenings, over tea. No lectures: everyone reads beforehand, and the discussion belongs to whoever is in the room.
-
-## Session records
-
-Every session leaves a record: the concept, the papers we read, and what the argument actually turned on. Papers and resources are linked from each.
-
-The records are collected in an open book — readable by the next session, and by anyone following the same papers.
 
 <p style="margin: 1.4rem 0 0;">
   <a href="https://consciousness-observers.github.io/concepts-and-approaches/" style="display: inline-block; padding: 0.65rem 1.8rem; font-size: 0.9375rem; font-weight: 600; background: var(--global-theme-color); color: #fff; border-radius: 7px; text-decoration: none;">Read the book →</a>
