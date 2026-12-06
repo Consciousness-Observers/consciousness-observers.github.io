@@ -19,7 +19,7 @@
             {% endif %}
             <img src="{{ member_image_path | relative_url }}" alt="{{ member.name }}"
                  style="width: 150px; height: 150px; object-fit: cover; border-radius: 50%;"
-                 loading="eager"
+                 loading="lazy"
                  onerror="this.onerror=null; this.parentElement.querySelector('source.responsive-img-srcset').remove();">
           </picture>
         {% else %}

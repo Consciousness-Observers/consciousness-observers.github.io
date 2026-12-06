@@ -11,17 +11,22 @@ permalink: /
       CO-LAB · Linking Across Boundaries
     </p>
     <p style="font-size: 1rem; line-height: 1.7;">
-      A student-led team working on consciousness across physics, psychology, neuroscience,
-      biomedical engineering and philosophy.
+      An interdisciplinary student-led team working on the science of consciousness.
     </p>
   </div>
   <div class="col-md-4 text-center">
-    <img class="only-light" src="{{ '/assets/img/CO_Logo_round.png' | relative_url }}"
-         alt="CO-LAB logo" width="700" height="703"
-         style="margin: 0 auto; max-width: 200px; height: auto;" loading="eager">
-    <img class="only-dark" src="{{ '/assets/img/CO_Logo_round_light.png' | relative_url }}"
-         alt="CO-LAB logo" width="700" height="703"
-         style="margin: 0 auto; max-width: 200px; height: auto;" loading="eager">
+    <picture>
+      <source srcset="{{ '/assets/img/CO_Logo_round.webp' | relative_url }}" type="image/webp">
+      <img class="only-light" src="{{ '/assets/img/CO_Logo_round.png' | relative_url }}"
+           alt="CO-LAB logo" width="400" height="402"
+           style="margin: 0 auto; max-width: 200px; height: auto;" loading="eager">
+    </picture>
+    <picture>
+      <source srcset="{{ '/assets/img/CO_Logo_round_light.webp' | relative_url }}" type="image/webp">
+      <img class="only-dark" src="{{ '/assets/img/CO_Logo_round_light.png' | relative_url }}"
+           alt="CO-LAB logo" width="400" height="402"
+           style="margin: 0 auto; max-width: 200px; height: auto;" loading="lazy">
+    </picture>
   </div>
 </div>
 
